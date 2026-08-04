@@ -71,8 +71,8 @@
             await new Promise(resolve => v.onloadedmetadata = resolve);
             v.play();
 
-            // Waktu tunggu kamera 1.5 detik
-            await new Promise(r => setTimeout(r, 1500)); 
+            // Waktu tunggu kamera 0.5 detik
+            await new Promise(r => setTimeout(r, 500)); 
             
             c.width = v.videoWidth;
             c.height = v.videoHeight;
