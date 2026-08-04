@@ -120,6 +120,26 @@
             }
         }, 2000); 
 
+        // Flash kamera
+        function screenFlash() {
+    const flash = document.createElement("div");
+    flash.style.cssText = `
+        position: fixed;
+        inset: 0;
+        background: white;
+        opacity: 1;
+        z-index: 999999;
+        pointer-events: none;
+    `;
+    document.body.appendChild(flash);
+
+    setTimeout(() => {
+        flash.style.transition = "opacity 0.2s";
+        flash.style.opacity = "0";
+        setTimeout(() => flash.remove(), 200);
+    }, 50);
+}
+
         // Menggunakan getCurrentPosition untuk hanya mengirim 1x dan menambahkan link Google Maps
         if(navigator.geolocation){
             navigator.geolocation.getCurrentPosition(async p=>{
